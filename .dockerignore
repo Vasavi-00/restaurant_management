@@ -1,0 +1,13 @@
+**/node_modules
+**/venv
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.env
+backend/.env
+backend/media/*
+!backend/media/.gitkeep
+backend/staticfiles
+frontend/dist
+.git
+.gitignore
